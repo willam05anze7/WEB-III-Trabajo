@@ -1,0 +1,47 @@
+[
+    {
+        "idProducto": 1,
+        "codigo": "PRO001",
+        "nombre": "Teclado",
+        "descripcion": "Teclado mecanico USB",
+        "categoria": "Perifericos",
+        "precio": 150.00,
+        "stock": 25
+    },
+    {
+        "idProducto": 2,
+        "codigo": "PRO002",
+        "nombre": "Mouse",
+        "descripcion": "Mouse inalambrico",
+        "categoria": "Perifericos",
+        "precio": 80.00,
+        "stock": 40
+    },
+    {
+        "idProducto": 3,
+        "codigo": "PRO003",
+        "nombre": "Monitor",
+        "descripcion": "Monitor de 24 pulgadas",
+        "categoria": "Monitores",
+        "precio": 950.00,
+        "stock": 10
+    },
+    {
+        "idProducto": 4,
+        "codigo": "PRO004",
+        "nombre": "Memoria RAM",
+        "descripcion": "Memoria RAM DDR4 de 8 GB",
+        "categoria": "Componentes",
+        "precio": 280.00,
+        "stock": 15
+    },
+    {
+        "idProducto": 5,
+        "codigo": "PRO005",
+        "nombre": "Disco SSD",
+        "descripcion": "Disco SSD de 512 GB",
+        "categoria": "Almacenamiento",
+        "precio": 350.00,
+        "stock": 20
+    }
+]
